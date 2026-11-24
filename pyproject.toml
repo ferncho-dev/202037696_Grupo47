@@ -1,0 +1,17 @@
+[project]
+name = "unad-202037696-grupo47"
+version = "1.0.0"
+description = "Sistema integrado de control de presion y mapeo de registros Modbus - UNAD 202037696 Grupo 47."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 79
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "D"]
+ignore = ["D104", "D203", "D213"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
