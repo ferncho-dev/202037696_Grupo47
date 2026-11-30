@@ -14,7 +14,6 @@
 **Integración Modular, Normalización PEP 8 y Optimización de CPU en un Sistema Interpretado de Control de Presión y Monitoreo Modbus**
 
 **Autores:** Fernando Tafurt Pinto, John Vairon Toro, Juan Camilo Murillo, Jhonn Enrique Santacruz 
-
 **Programa:** Ingeniería Electrónica y telecomunicaciones — ECBTI, Universidad Nacional Abierta y a Distancia (UNAD)  
 **Curso:** Lenguajes Interpretados (202037696) — Grupo 47  
 
