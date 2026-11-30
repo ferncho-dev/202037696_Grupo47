@@ -37,7 +37,7 @@ Este proyecto consolida los módulos desarrollados a lo largo del periodo acadé
 | :--- | :--- | :--- | :--- |
 | **Líder de Integración** | Fernando Tafurt Pinto | [`@ferncho-dev`](https://github.com/ferncho-dev) | Creación del repo `202037696_Grupo47`, gestión de ramas, resolución de conflictos y consolidación. |
 | **Auditor PEP 8** | John Vairon Toro Carlosama | [`@jhon4carlosama-ux`](https://github.com/jhon4carlosama-ux) | Verificación de indentación (4 espacios), `snake_case`, límite de 79 caracteres y homogeneidad. |
-| **Redactor Técnico** | Juan Camilo Murillo Idárraga | [`@juancamilomurilloidarraga`](https://github.com/juancamilomurilloidarraga) | Redacción del Artículo de Sustentación Técnica (ABR, métricas CPU, impacto industrial y DUA). |
+| **Redactor Técnico** | Juan Camilo Murillo Idarraga | [`@juancamilomurilloidarraga`](https://github.com/juancamilomurilloidarraga) | Redacción del Artículo de Sustentación Técnica (ABR, métricas CPU, impacto industrial y DUA). |
 | **Revisor de Calidad** | Jhonn Enrique Santacruz Guerrero | [`@jonnsonex`](https://github.com/jonnsonex) | Ejecución de pruebas `pytest`, auditoría cruzada intergrupal y revisión de citas APA 7.ª ed. |
 
 ## 4. Ejecución y Verificación Local
